@@ -1,0 +1,24 @@
+{
+  "name": ".github",
+  "license": "UNLICENSED",
+  "author": "WillBooster Inc.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reviewfixloop/.github.git"
+  },
+  "scripts": {
+    "cleanup": "bun wb lint --fix --format",
+    "format": "bun wb lint --format",
+    "lint": "bun wb lint",
+    "lint-fix": "bun wb lint --fix",
+    "test": "bun wb test",
+    "verify": "bun wb verify",
+    "verify-full": "bun wb verify --full",
+    "test/ci": "bun wb test-on-ci",
+    "prepare": "(bun lefthook install || true) && (test ! -f .lefthook/normalize-bun-lockfile.sh || bash .lefthook/normalize-bun-lockfile.sh)"
+  },
+  "devDependencies": {
+    "@willbooster/wb": "25.2.0",
+    "lefthook": "2.3.3"
+  }
+}
