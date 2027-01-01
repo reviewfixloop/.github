@@ -18,7 +18,7 @@
     "prepare": "(bun lefthook install || true) && (test ! -f .lefthook/normalize-bun-lockfile.sh || bash .lefthook/normalize-bun-lockfile.sh)"
   },
   "devDependencies": {
-    "@willbooster/wb": "25.2.0",
+    "@willbooster/wb": "26.0.11",
     "lefthook": "2.3.3"
   }
 }
